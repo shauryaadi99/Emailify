@@ -1,0 +1,467 @@
+{
+  "sent": [
+    {
+      "company": "Amazon",
+      "email": "s.n@amazon.com",
+      "subject": "Exploring Software Engineering Opportunities at Amazon",
+      "sentAt": "2026-08-24T17:53:59.322Z",
+      "messageId": "<5be7c3c4-e466-3e2f-cb10-0f181af9ac4f@gmail.com>"
+    },
+    {
+      "company": "Nvidia",
+      "email": "mohammednabe@nvidia.com",
+      "subject": "Exploring Software Engineering Opportunities at Nvidia",
+      "sentAt": "2026-08-24T17:54:55.713Z",
+      "messageId": "<dba8d169-2f4d-2411-6e42-1d22f1c98a73@gmail.com>"
+    },
+    {
+      "company": "Nike",
+      "email": "arivoli.sampathkumar@nike.com",
+      "subject": "Exploring Software Engineering Opportunities at Nike",
+      "sentAt": "2026-08-24T17:56:02.706Z",
+      "messageId": "<eb034a90-5c52-5fe9-7e85-dd9d1ea765cc@gmail.com>"
+    },
+    {
+      "company": "Google",
+      "email": "yaanchal@google.com",
+      "subject": "Exploring Software Engineering Opportunities at Google",
+      "sentAt": "2026-08-24T17:57:11.145Z",
+      "messageId": "<0a12988d-75e9-505b-4814-a2c2d41b7230@gmail.com>"
+    },
+    {
+      "company": "Salesforce",
+      "email": "aman.verma@salesforce.com",
+      "subject": "Exploring Software Engineering Opportunities at Salesforce",
+      "sentAt": "2026-08-24T17:57:54.851Z",
+      "messageId": "<b583e117-4649-a707-70a6-e804a217d742@gmail.com>"
+    },
+    {
+      "company": "Apple",
+      "email": "reshma_kk@apple.com",
+      "subject": "Exploring Software Engineering Opportunities at Apple",
+      "sentAt": "2026-08-24T17:58:48.786Z",
+      "messageId": "<bc36ef3c-90a4-8b20-f9c8-153e5c13228f@gmail.com>"
+    },
+    {
+      "company": "Microsoft",
+      "email": "rshashank@microsoft.com",
+      "subject": "Exploring Software Engineering Opportunities at Microsoft",
+      "sentAt": "2026-08-24T18:00:42.983Z",
+      "messageId": "<f0a0f6ef-d3c0-db3a-6a42-aa94093aee77@gmail.com>"
+    },
+    {
+      "company": "TCS",
+      "email": "venkatesh.kadirvel@tcs.com",
+      "subject": "Exploring Software Engineering Opportunities at TCS",
+      "sentAt": "2026-08-24T18:01:27.285Z",
+      "messageId": "<411b701a-0bda-0b5f-99d2-4e3aa00215cc@gmail.com>"
+    },
+    {
+      "company": "SAP Labs",
+      "email": "a.khandelwal@sap.com",
+      "subject": "Exploring Software Engineering Opportunities at SAP Labs",
+      "sentAt": "2026-08-24T18:02:12.395Z",
+      "messageId": "<072b0e36-dc67-1582-cf9d-916a1d3bb750@gmail.com>"
+    },
+    {
+      "company": "VISA",
+      "email": "gorajend@visa.com",
+      "subject": "Exploring Software Engineering Opportunities at VISA",
+      "sentAt": "2026-08-24T18:02:54.471Z",
+      "messageId": "<7b839e93-18d3-f3fe-bb36-499cba8a22c3@gmail.com>"
+    },
+    {
+      "company": "Zomato",
+      "email": "ananya.jain@zomato.com",
+      "subject": "Exploring Software Engineering Opportunities at Zomato",
+      "sentAt": "2026-08-24T18:03:41.965Z",
+      "messageId": "<e74aaf88-5219-f240-9d22-754723220181@gmail.com>"
+    },
+    {
+      "company": "Swiggy",
+      "email": "priti.patil_ch@external.swiggy.in",
+      "subject": "Exploring Software Engineering Opportunities at Swiggy",
+      "sentAt": "2026-08-24T18:04:19.466Z",
+      "messageId": "<868876d6-1e8f-a694-adf2-602e12f49b41@gmail.com>"
+    },
+    {
+      "company": "Blinkit",
+      "email": "shruti.anand@blinkit.com",
+      "subject": "Exploring Software Engineering Opportunities at Blinkit",
+      "sentAt": "2026-08-24T18:04:57.737Z",
+      "messageId": "<e3a006b4-1278-fe54-bb61-40a31efc42e2@gmail.com>"
+    },
+    {
+      "company": "Coursera",
+      "email": "nkhatter@coursera.org",
+      "subject": "Exploring Software Engineering Opportunities at Coursera",
+      "sentAt": "2026-08-24T18:05:37.458Z",
+      "messageId": "<4453a6d0-7bf5-b585-82dd-ca796cfa0ccf@gmail.com>"
+    },
+    {
+      "company": "Barclays",
+      "email": "himali.gaikwad@barclays.com",
+      "subject": "Exploring Software Engineering Opportunities at Barclays",
+      "sentAt": "2026-08-24T18:06:14.156Z",
+      "messageId": "<fde0a523-248f-1423-3b19-682df37593e5@gmail.com>"
+    },
+    {
+      "company": "Pure Storage",
+      "email": "amogaveera@purestorage.com",
+      "subject": "Exploring Software Engineering Opportunities at Pure Storage",
+      "sentAt": "2026-08-24T18:06:49.798Z",
+      "messageId": "<e7fd989c-d8f4-aa67-8e96-951d6ac8d777@gmail.com>"
+    },
+    {
+      "company": "Upstox",
+      "email": "jeevan.kurian@upstox.com",
+      "subject": "Exploring Software Engineering Opportunities at Upstox",
+      "sentAt": "2026-08-24T18:07:25.519Z",
+      "messageId": "<ff34ee0c-c8e6-d57e-cca6-98c7d5800526@gmail.com>"
+    },
+    {
+      "company": "Delhivery",
+      "email": "dalima.gupta@delhivery.com",
+      "subject": "Exploring Software Engineering Opportunities at Delhivery",
+      "sentAt": "2026-08-24T18:08:17.597Z",
+      "messageId": "<4659582d-2840-2335-8f33-2cc23803b6fd@gmail.com>"
+    },
+    {
+      "company": "Lenskart",
+      "email": "nirbhay.gaur@lenskart.com",
+      "subject": "Exploring Software Engineering Opportunities at Lenskart",
+      "sentAt": "2026-08-24T18:08:55.134Z",
+      "messageId": "<aae512b6-b9c9-93d9-d3f7-5998b09a2b62@gmail.com>"
+    },
+    {
+      "company": "Deloitte",
+      "email": "sosneh@deloitte.com",
+      "subject": "Exploring Software Engineering Opportunities at Deloitte",
+      "sentAt": "2026-08-24T18:09:41.603Z",
+      "messageId": "<5cbf551e-9ff1-53c3-e00e-f268f5a253c8@gmail.com>"
+    },
+    {
+      "company": "Astuto.ai",
+      "email": "rajni@astuto.ai",
+      "subject": "Exploring Software Engineering Opportunities at Astuto.ai",
+      "sentAt": "2026-08-25T02:13:52.177Z",
+      "messageId": "<77dbbf3f-e612-880f-5ec6-cb86616c9f2c@gmail.com>"
+    },
+    {
+      "company": "Unifize",
+      "email": "sakshi.sethia@unifize.com",
+      "subject": "Exploring Software Engineering Opportunities at Unifize",
+      "sentAt": "2026-08-25T02:14:23.292Z",
+      "messageId": "<6e5f262a-b7d9-1a60-fe84-5e26ce6cb63a@gmail.com>"
+    },
+    {
+      "company": "Moneyview",
+      "email": "roopna.puthiyedath@moneyview.in",
+      "subject": "Exploring Software Engineering Opportunities at Moneyview",
+      "sentAt": "2026-08-25T02:15:02.517Z",
+      "messageId": "<e3432029-befa-1e1b-6835-dc6e6d864c23@gmail.com>"
+    },
+    {
+      "company": "Groww",
+      "email": "mamatha.cg@groww.in",
+      "subject": "Exploring Software Engineering Opportunities at Groww",
+      "sentAt": "2026-08-25T02:15:47.325Z",
+      "messageId": "<5fc051e0-010a-d4b4-5d84-bfa3fdb06e1f@gmail.com>"
+    },
+    {
+      "company": "HCL",
+      "email": "shwetang_shukla@hcl.com",
+      "subject": "Exploring Software Engineering Opportunities at HCL",
+      "sentAt": "2026-08-25T02:16:47.555Z",
+      "messageId": "<1c05406d-2d52-dcc3-cbfc-52ea3f4b3faa@gmail.com>"
+    },
+    {
+      "company": "Ford",
+      "email": "jparmar@ford.com",
+      "subject": "Exploring Software Engineering Opportunities at Ford",
+      "sentAt": "2026-08-25T02:17:30.256Z",
+      "messageId": "<2ebc17f6-651d-1ed2-f442-dd2b392f6158@gmail.com>"
+    },
+    {
+      "company": "Acko",
+      "email": "diptiranjan.pradhan@acko.tech",
+      "subject": "Exploring Software Engineering Opportunities at Acko",
+      "sentAt": "2026-08-25T02:18:09.764Z",
+      "messageId": "<4f58d696-2db2-00a1-bc31-87dc89271bad@gmail.com>"
+    },
+    {
+      "company": "LinkedIn",
+      "email": "shjacob@linkedin.com",
+      "subject": "Software Engineering Opportunity — Shaurya Verma",
+      "sentAt": "2026-08-25T02:18:57.040Z",
+      "messageId": "<271d5c01-3d69-34ff-b2f3-b94758c64db2@gmail.com>"
+    },
+    {
+      "company": "Atlassian",
+      "email": "vpandiyan@atlassian.com",
+      "subject": "Exploring Software Engineering Opportunities at Atlassian",
+      "sentAt": "2026-08-25T02:19:31.703Z",
+      "messageId": "<0a6534ae-ef8c-adb2-a01f-6911432e1d29@gmail.com>"
+    },
+    {
+      "company": "Jupiter AI Labs",
+      "email": "aishwarya@juppiterailabs.com",
+      "subject": "Exploring Software Engineering Opportunities at Jupiter AI Labs",
+      "sentAt": "2026-08-25T02:20:13.780Z",
+      "messageId": "<886b3664-6d65-31b3-f7ad-a00ac3e7daf3@gmail.com>"
+    },
+    {
+      "company": "KPMG",
+      "email": "sr@kpmg.com",
+      "subject": "Exploring Software Engineering Opportunities at KPMG",
+      "sentAt": "2026-08-25T02:20:59.499Z",
+      "messageId": "<5259a1c8-933a-2e51-6b3d-c43badb59263@gmail.com>"
+    },
+    {
+      "company": "Citi Bank",
+      "email": "jyoti.mehta@citi.com",
+      "subject": "Exploring Software Engineering Opportunities at Citi Bank",
+      "sentAt": "2026-08-25T02:21:39.966Z",
+      "messageId": "<000ab790-9dcc-5711-3e13-f925db638d2d@gmail.com>"
+    },
+    {
+      "company": "IDFC First Bank",
+      "email": "aftin.paul@idfcfirstbank.com",
+      "subject": "Exploring Software Engineering Opportunities at IDFC First Bank",
+      "sentAt": "2026-08-25T02:22:22.002Z",
+      "messageId": "<800eb59a-7e5b-20d2-d8c7-8c532a465606@gmail.com>"
+    },
+    {
+      "company": "McKinsey",
+      "email": "prateek_taneja@mckinsey.com",
+      "subject": "Exploring Software Engineering Opportunities at McKinsey",
+      "sentAt": "2026-08-25T02:22:57.526Z",
+      "messageId": "<f19db532-4fa7-86fc-3da5-50a2cb0fe5b4@gmail.com>"
+    },
+    {
+      "company": "ValueLabs",
+      "email": "nagarani.racharla@valuelabs.com",
+      "subject": "Exploring Software Engineering Opportunities at ValueLabs",
+      "sentAt": "2026-08-25T02:23:29.273Z",
+      "messageId": "<7e2bff3c-660c-549b-750d-2d0d8bc26ca0@gmail.com>"
+    },
+    {
+      "company": "Red Hat",
+      "email": "broutray@redhat.com",
+      "subject": "Exploring Software Engineering Opportunities at Red Hat",
+      "sentAt": "2026-08-25T02:24:15.259Z",
+      "messageId": "<e2f1f88e-6c18-2a36-1f28-13d66fa4d69d@gmail.com>"
+    },
+    {
+      "company": "Workday",
+      "email": "rucha.verma@workday.com",
+      "subject": "Exploring Software Engineering Opportunities at Workday",
+      "sentAt": "2026-08-25T02:25:04.520Z",
+      "messageId": "<2bceff84-601e-02ad-f99a-e4732b069ec6@gmail.com>"
+    },
+    {
+      "company": "Google",
+      "email": "smritiverma@google.com",
+      "subject": "Exploring Software Engineering Opportunities at Google",
+      "sentAt": "2026-08-25T02:25:51.618Z",
+      "messageId": "<eb0aee62-ea79-88f9-956e-8c0fc28ccf35@gmail.com>"
+    },
+    {
+      "company": "Motilal Oswal",
+      "email": "priyanka.p@motilaloswal.com",
+      "subject": "Exploring Software Engineering Opportunities at Motilal Oswal",
+      "sentAt": "2026-08-25T02:26:37.184Z",
+      "messageId": "<6844a6e9-6db5-798c-5bee-60b40635f576@gmail.com>"
+    },
+    {
+      "company": "Ditto",
+      "email": "deepa@joinditto.in",
+      "subject": "Exploring Software Engineering Opportunities at Ditto",
+      "sentAt": "2026-08-25T02:27:23.494Z",
+      "messageId": "<3a95f36b-bafa-c37f-ef1b-6b3e50a5be3e@gmail.com>"
+    },
+    {
+      "company": "Groww",
+      "email": "nisha.tandon@groww.in",
+      "subject": "Exploring Software Engineering Opportunities at Groww",
+      "sentAt": "2026-08-25T02:31:26.256Z",
+      "messageId": "<c8a003e0-720b-4ec8-5c39-6e52b0662f71@gmail.com>"
+    },
+    {
+      "company": "Cashkaro",
+      "email": "sumi@cashkaro.com",
+      "subject": "Exploring Software Engineering Opportunities at Cashkaro",
+      "sentAt": "2026-08-25T02:32:23.787Z",
+      "messageId": "<ae3bc89d-4285-8d72-027e-637107623bb1@gmail.com>"
+    },
+    {
+      "company": "Spinny",
+      "email": "harsh.satija@spinny.com",
+      "subject": "Exploring Software Engineering Opportunities at Spinny",
+      "sentAt": "2026-08-25T02:33:13.345Z",
+      "messageId": "<6d965027-84f0-ebde-850e-a25007933ceb@gmail.com>"
+    },
+    {
+      "company": "CoinSwitch",
+      "email": "nupur@coinswitch.co",
+      "subject": "Exploring Software Engineering Opportunities at CoinSwitch",
+      "sentAt": "2026-08-25T02:34:06.320Z",
+      "messageId": "<c454eb6e-4aca-2849-9610-ff08ded79352@gmail.com>"
+    },
+    {
+      "company": "PetPooja",
+      "email": "aman.jobanputra@petpooja.com",
+      "subject": "Exploring Software Engineering Opportunities at PetPooja",
+      "sentAt": "2026-08-25T02:34:56.238Z",
+      "messageId": "<1ab4ef43-ddc1-3fcb-5a81-e6ad1231073f@gmail.com>"
+    },
+    {
+      "company": "Zypp Electric",
+      "email": "jyotsana.singh@zypp.app",
+      "subject": "Exploring Software Engineering Opportunities at Zypp Electric",
+      "sentAt": "2026-08-25T02:35:53.596Z",
+      "messageId": "<6b27952a-8e1e-4bc3-9855-6e2e75267a40@gmail.com>"
+    },
+    {
+      "company": "Khatabook",
+      "email": "apurva.shetty@khata.book",
+      "subject": "Exploring Software Engineering Opportunities at Khatabook",
+      "sentAt": "2026-08-25T02:36:40.558Z",
+      "messageId": "<a8edd591-68a0-17cf-0459-2ba3ec707582@gmail.com>"
+    },
+    {
+      "company": "Vyapar",
+      "email": "satpaalsingh@vyaparapp.in",
+      "subject": "Exploring Software Engineering Opportunities at Vyapar",
+      "sentAt": "2026-08-25T02:37:35.738Z",
+      "messageId": "<7f0d7ef9-565b-ce92-7f91-6d3ec7f45383@gmail.com>"
+    },
+    {
+      "company": "Rupeek",
+      "email": "mohd.akhter@rupeek.com",
+      "subject": "Exploring Software Engineering Opportunities at Rupeek",
+      "sentAt": "2026-08-25T02:38:26.215Z",
+      "messageId": "<f2ebb71b-98be-737c-bb79-97c296330452@gmail.com>"
+    },
+    {
+      "company": "PagarBook",
+      "email": "shivani.sharma@pagarbook.com",
+      "subject": "Exploring Software Engineering Opportunities at PagarBook",
+      "sentAt": "2026-08-25T02:39:15.435Z",
+      "messageId": "<5c624432-74eb-4911-09c7-8dda6bff46c9@gmail.com>"
+    },
+    {
+      "company": "Flobiz",
+      "email": "sukant.singh@flobiz.in",
+      "subject": "Exploring Software Engineering Opportunities at Flobiz",
+      "sentAt": "2026-08-25T02:40:19.965Z",
+      "messageId": "<571acdf3-3a1c-67b3-e475-15d2d6d70a13@gmail.com>"
+    },
+    {
+      "company": "HappyLocate",
+      "email": "shiwangip@happylocate.com",
+      "subject": "Exploring Software Engineering Opportunities at HappyLocate",
+      "sentAt": "2026-08-25T02:41:09.999Z",
+      "messageId": "<f1805c3b-156f-9a06-6308-7d5cfc8b764e@gmail.com>"
+    },
+    {
+      "company": "Jupiter",
+      "email": "waseem.shariff@jupiter.money",
+      "subject": "Exploring Software Engineering Opportunities at Jupiter",
+      "sentAt": "2026-08-25T02:42:01.483Z",
+      "messageId": "<32f1dca1-f51e-fcd5-61b9-bf744c1def1b@gmail.com>"
+    },
+    {
+      "company": "Fi (epiFi)",
+      "email": "maithreyi@epifi.com",
+      "subject": "Exploring Software Engineering Opportunities at Fi (epiFi)",
+      "sentAt": "2026-08-25T02:43:02.921Z",
+      "messageId": "<f2eef94f-6ade-7035-b943-67378cd3fcfb@gmail.com>"
+    },
+    {
+      "company": "Uni Card",
+      "email": "aayushi.sharma@uni.club",
+      "subject": "Exploring Software Engineering Opportunities at Uni Card",
+      "sentAt": "2026-08-25T02:43:51.352Z",
+      "messageId": "<51247a25-06c4-c6ab-31d6-ecf8a9fbb86d@gmail.com>"
+    },
+    {
+      "company": "Simpl",
+      "email": "ayesha.siddiqua@getsimpl.com",
+      "subject": "Exploring Software Engineering Opportunities at Simpl",
+      "sentAt": "2026-08-25T02:44:44.319Z",
+      "messageId": "<d9e1fb35-a8b3-c068-d5c2-5c18b4c68b0e@gmail.com>"
+    },
+    {
+      "company": "Cashfree Payments",
+      "email": "sunitha@cashfree.com",
+      "subject": "Exploring Software Engineering Opportunities at Cashfree Payments",
+      "sentAt": "2026-08-25T02:45:28.815Z",
+      "messageId": "<11ee179e-a919-b66a-ae09-f8a35fc8fd29@gmail.com>"
+    },
+    {
+      "company": "Jar",
+      "email": "snehal@changejar.in",
+      "subject": "Exploring Software Engineering Opportunities at Jar",
+      "sentAt": "2026-08-25T02:46:14.609Z",
+      "messageId": "<763f6efb-9292-e4c9-afe1-06f85c8cc1c7@gmail.com>"
+    },
+    {
+      "company": "Slice",
+      "email": "neetika.thakur@sliceit.com",
+      "subject": "Exploring Software Engineering Opportunities at Slice",
+      "sentAt": "2026-08-25T02:47:02.696Z",
+      "messageId": "<234d4039-e960-e81a-450f-0c34597f1248@gmail.com>"
+    },
+    {
+      "company": "Stock Edge",
+      "email": "pradipta@stockedge.com",
+      "subject": "Exploring Software Engineering Opportunities at Stock Edge",
+      "sentAt": "2026-08-25T02:47:57.239Z",
+      "messageId": "<c094a5ee-e017-e4d0-3079-bb6eb029feba@gmail.com>"
+    },
+    {
+      "company": "KreditBee",
+      "email": "poulomi.patra@kreditbee.in",
+      "subject": "Exploring Software Engineering Opportunities at KreditBee",
+      "sentAt": "2026-08-25T02:59:03.540Z",
+      "messageId": "<4532acac-3a58-804d-d63f-fe0faf3b78ca@gmail.com>"
+    },
+    {
+      "company": "Money View",
+      "email": "richa.ranjan@moneyview.in",
+      "subject": "Exploring Software Engineering Opportunities at Money View",
+      "sentAt": "2026-08-25T02:59:54.726Z",
+      "messageId": "<d65e128e-26d7-138e-faff-9e844d305f7d@gmail.com>"
+    },
+    {
+      "company": "Fibe",
+      "email": "tejashree.deote@fibe.in",
+      "subject": "Exploring Software Engineering Opportunities at Fibe",
+      "sentAt": "2026-08-25T03:00:25.547Z",
+      "messageId": "<c4fdcf9b-c0f2-800c-48e3-ffbbc5a9c032@gmail.com>"
+    },
+    {
+      "company": "DMI Finance",
+      "email": "deeya.kochhar@dmifinance.in",
+      "subject": "Exploring Software Engineering Opportunities at DMI Finance",
+      "sentAt": "2026-08-25T03:01:09.191Z",
+      "messageId": "<bc213d17-0bb8-c4d9-2f6b-3c09dcc97fbf@gmail.com>"
+    },
+    {
+      "company": "CoinDCX",
+      "email": "shweta.singh@coindcx.com",
+      "subject": "Exploring Software Engineering Opportunities at CoinDCX",
+      "sentAt": "2026-08-25T03:01:45.620Z",
+      "messageId": "<a8de837b-b3b2-4ad1-5f22-2a460c5a82c5@gmail.com>"
+    },
+    {
+      "company": "WazirX",
+      "email": "raily.g@wazirx.com",
+      "subject": "Exploring Software Engineering Opportunities at WazirX",
+      "sentAt": "2026-08-25T03:02:30.337Z",
+      "messageId": "<79a0ca6a-2e1d-89b7-4b1c-e19c3871e485@gmail.com>"
+    }
+  ],
+  "daily": {}
+}

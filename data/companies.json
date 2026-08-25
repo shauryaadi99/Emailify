@@ -1,0 +1,332 @@
+[
+  {
+    "company": "Amazon",
+    "email": "s.n@amazon.com",
+    "status": "Verify"
+  },
+  {
+    "company": "Nvidia",
+    "email": "mohammednabe@nvidia.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Nike",
+    "email": "arivoli.sampathkumar@nike.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Google",
+    "email": "yaanchal@google.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Salesforce",
+    "email": "aman.verma@salesforce.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Apple",
+    "email": "reshma_kk@apple.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Microsoft",
+    "email": "rshashank@microsoft.com",
+    "status": "Valid"
+  },
+  {
+    "company": "TCS",
+    "email": "venkatesh.kadirvel@tcs.com",
+    "status": "Valid"
+  },
+  {
+    "company": "SAP Labs",
+    "email": "a.khandelwal@sap.com",
+    "status": "Valid"
+  },
+  {
+    "company": "VISA",
+    "email": "gorajend@visa.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Zomato",
+    "email": "ananya.jain@zomato.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Swiggy",
+    "email": "priti.patil_ch@external.swiggy.in",
+    "status": "Verify"
+  },
+  {
+    "company": "Blinkit",
+    "email": "shruti.anand@blinkit.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Coursera",
+    "email": "nkhatter@coursera.org",
+    "status": "Valid"
+  },
+  {
+    "company": "Barclays",
+    "email": "himali.gaikwad@barclays.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Pure Storage",
+    "email": "amogaveera@purestorage.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Upstox",
+    "email": "jeevan.kurian@upstox.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Delhivery",
+    "email": "dalima.gupta@delhivery.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Lenskart",
+    "email": "nirbhay.gaur@lenskart.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Deloitte",
+    "email": "sosneh@deloitte.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Astuto.ai",
+    "email": "rajni@astuto.ai",
+    "status": "Valid"
+  },
+  {
+    "company": "Unifize",
+    "email": "sakshi.sethia@unifize.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Moneyview",
+    "email": "roopna.puthiyedath@moneyview.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Groww",
+    "email": "mamatha.cg@groww.in",
+    "status": "Valid"
+  },
+  {
+    "company": "HCL",
+    "email": "shwetang_shukla@hcl.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Ford",
+    "email": "jparmar@ford.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Acko",
+    "email": "diptiranjan.pradhan@acko.tech",
+    "status": "Valid"
+  },
+  {
+    "company": "LinkedIn",
+    "email": "shjacob@linkedin.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Atlassian",
+    "email": "vpandiyan@atlassian.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Jupiter AI Labs",
+    "email": "aishwarya@juppiterailabs.com",
+    "status": "Verify"
+  },
+  {
+    "company": "KPMG",
+    "email": "sr@kpmg.com",
+    "status": "Verify"
+  },
+  {
+    "company": "Citi Bank",
+    "email": "jyoti.mehta@citi.com",
+    "status": "Valid"
+  },
+  {
+    "company": "IDFC First Bank",
+    "email": "aftin.paul@idfcfirstbank.com",
+    "status": "Valid"
+  },
+  {
+    "company": "McKinsey",
+    "email": "prateek_taneja@mckinsey.com",
+    "status": "Valid"
+  },
+  {
+    "company": "ValueLabs",
+    "email": "nagarani.racharla@valuelabs.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Red Hat",
+    "email": "broutray@redhat.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Workday",
+    "email": "rucha.verma@workday.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Google",
+    "email": "smritiverma@google.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Motilal Oswal",
+    "email": "priyanka.p@motilaloswal.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Ditto",
+    "email": "deepa@joinditto.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Groww",
+    "email": "nisha.tandon@groww.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Cashkaro",
+    "email": "sumi@cashkaro.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Spinny",
+    "email": "harsh.satija@spinny.com",
+    "status": "Valid"
+  },
+  {
+    "company": "CoinSwitch",
+    "email": "nupur@coinswitch.co",
+    "status": "Valid"
+  },
+  {
+    "company": "PetPooja",
+    "email": "aman.jobanputra@petpooja.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Zypp Electric",
+    "email": "jyotsana.singh@zypp.app",
+    "status": "Valid"
+  },
+  {
+    "company": "Khatabook",
+    "email": "apurva.shetty@khata.book",
+    "status": "Verify"
+  },
+  {
+    "company": "Vyapar",
+    "email": "satpaalsingh@vyaparapp.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Rupeek",
+    "email": "mohd.akhter@rupeek.com",
+    "status": "Valid"
+  },
+  {
+    "company": "PagarBook",
+    "email": "shivani.sharma@pagarbook.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Flobiz",
+    "email": "sukant.singh@flobiz.in",
+    "status": "Valid"
+  },
+  {
+    "company": "HappyLocate",
+    "email": "shiwangip@happylocate.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Jupiter",
+    "email": "waseem.shariff@jupiter.money",
+    "status": "Valid"
+  },
+  {
+    "company": "Fi (epiFi)",
+    "email": "maithreyi@epifi.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Uni Card",
+    "email": "aayushi.sharma@uni.club",
+    "status": "Valid"
+  },
+  {
+    "company": "Simpl",
+    "email": "ayesha.siddiqua@getsimpl.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Cashfree Payments",
+    "email": "sunitha@cashfree.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Jar",
+    "email": "snehal@changejar.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Slice",
+    "email": "neetika.thakur@sliceit.com",
+    "status": "Valid"
+  },
+  {
+    "company": "Stock Edge",
+    "email": "pradipta@stockedge.com",
+    "status": "Valid"
+  },
+  {
+    "company": "KreditBee",
+    "email": "poulomi.patra@kreditbee.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Money View",
+    "email": "richa.ranjan@moneyview.in",
+    "status": "Valid"
+  },
+  {
+    "company": "Fibe",
+    "email": "tejashree.deote@fibe.in",
+    "status": "Valid"
+  },
+  {
+    "company": "DMI Finance",
+    "email": "deeya.kochhar@dmifinance.in",
+    "status": "Valid"
+  },
+  {
+    "company": "CoinDCX",
+    "email": "shweta.singh@coindcx.com",
+    "status": "Valid"
+  },
+  {
+    "company": "WazirX",
+    "email": "raily.g@wazirx.com",
+    "status": "Valid"
+  }
+]

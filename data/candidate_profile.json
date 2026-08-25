@@ -1,0 +1,291 @@
+{
+  "identity": {
+    "name": "Shaurya Aditya Verma",
+    "phone": "+91-7667817756",
+    "email": "shauryaaditya99@gmail.com"
+  },
+
+  "education": {
+    "institution": "Birla Institute of Technology, MESRA",
+    "degree": "Bachelor of Technology in Computer Science",
+    "duration": "September 2023 – 2027",
+    "cgpa": "8.06/10.00"
+  },
+
+  "technical_profile": {
+    "programming_languages": [
+      "C++",
+      "JavaScript (ES6+)",
+      "Java"
+    ],
+
+    "backend_web": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "React.js",
+      "MongoDB",
+      "Redux"
+    ],
+
+    "databases": [
+      "MongoDB (Indexing, Aggregation)",
+      "PostgreSQL"
+    ],
+
+    "tools_platforms": [
+      "Git",
+      "GitHub",
+      "Postman"
+    ],
+
+    "systems_backend": [
+      "API Design",
+      "Database Schema Design",
+      "Caching Strategies",
+      "Scalability",
+      "Performance Optimization",
+      "Error Handling"
+    ],
+
+    "cloud_deployment": [
+      "AWS (EC2, S3)",
+      "Vercel"
+    ],
+
+    "ai_applied_ml": [
+      "LangChain",
+      "OpenAI API",
+      "Google Gemini API",
+      "Vector Embeddings",
+      "RAG"
+    ]
+  },
+
+  "experience": [
+    {
+      "company": "BitAcademia",
+      "role": "Technical Head",
+      "duration": "2025 – Present",
+      "evidence": [
+        "Leading development and maintenance of an academic portal used by 600+ CSE students at BIT Mesra.",
+        "Led the transition from a single-batch architecture to a scalable multi-batch system.",
+        "Redesigned database schemas and introduced batch-wise data segregation.",
+        "Coordinated implementation of role-based admin controls.",
+        "Redesigned database schemas for project title management.",
+        "Implemented professor-side title assignment so group members automatically inherit the same project metadata.",
+        "Monitored production services and diagnosed backend performance bottlenecks.",
+        "Deployed iterative improvements to enhance system reliability and support growing platform adoption."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Connecting Campuses",
+      "category": "Full-Stack / Web Development",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "TailwindCSS",
+        "JavaScript"
+      ],
+      "evidence": [
+        "Designed and developed a scalable 5-module campus platform.",
+        "Enabled access to news, listings, carpools, marketplace, and attendance features.",
+        "Supported 25+ weekly active users.",
+        "Engineered RESTful APIs with MongoDB.",
+        "Optimized application performance through route-level code splitting.",
+        "Improved API utilization and modular backend design.",
+        "Improved responsiveness while supporting future scalability."
+      ]
+    },
+
+    {
+      "name": "Medisage",
+      "category": "AI / Backend / RAG",
+      "technologies": [
+        "Node.js",
+        "LangChain.js",
+        "Pinecone (Vector DB)",
+        "Groq API",
+        "REST APIs",
+        "Telegram Bot API"
+      ],
+      "evidence": [
+        "Designed and implemented backend services for an AI-powered medical assistant.",
+        "Built retrieval-based pipelines over 19,000+ structured medical knowledge records.",
+        "Built REST APIs with input validation and error handling.",
+        "Served real-time user queries through a Telegram bot interface.",
+        "Optimized vector-based semantic retrieval workflows using Pinecone.",
+        "Worked toward stable response times and consistent performance under concurrent user interactions."
+      ]
+    }
+  ],
+
+  "competitive_programming": {
+    "dsa_problems": "1200+",
+    "platforms": [
+      "LeetCode",
+      "Codeforces",
+      "CodeChef",
+      "GeeksforGeeks"
+    ],
+
+    "leetcode": {
+      "title": "Knight",
+      "global_percentile": "Top 5% globally",
+      "rating": "1938",
+      "best_contest_finish": "Rank 437 among 40K+ participants in Weekly Contest 506"
+    },
+
+    "codechef": {
+      "rating": "3 Star",
+      "max_rating": "1637",
+      "achievement": "Global Rank 881 in CodeChef Starters 215 (Div C)"
+    },
+
+    "codeforces": {
+      "rating": "Pupil",
+      "max_rating": "1323",
+      "achievement": "Rank 2599 in Codeforces Round 1064 (Div 2)"
+    }
+  },
+
+  "achievements": [
+    {
+      "achievement": "2nd Place",
+      "event": "IETE DevQuest 2024",
+      "description": "Competitive inter-college development-focused hackathon."
+    },
+    {
+      "achievement": "3rd Place",
+      "event": "Pantheon Hackathon",
+      "organization": "BIT Mesra"
+    },
+    {
+      "achievement": "Qualifier",
+      "event": "Smart India Hackathon (SIH)",
+      "frequency": "Twice",
+      "role": "Team member and team leader"
+    }
+  ],
+
+  "leadership_and_responsibility": [
+    {
+      "role": "Technical Head",
+      "organization": "BitAcademia",
+      "duration": "2025 – Present"
+    },
+    {
+      "role": "Technical Member",
+      "organization": "GDG On Campus, BIT Mesra",
+      "duration": "2023–Present",
+      "evidence": [
+        "Conducted peer-learning workshops on problem-solving and web development."
+      ]
+    },
+    {
+      "role": "Anchor",
+      "organization": "CSE Senior Batch Farewell Ceremony",
+      "evidence": [
+        "Hosted the departmental farewell ceremony.",
+        "Engaged the audience and coordinated event proceedings."
+      ]
+    },
+    {
+      "role": "Member",
+      "organization": "Ehsaas Dramatic Society",
+      "duration": "2024–Present",
+      "evidence": [
+        "Represented BIT Mesra at Mood Indigo 2024 (IIT Bombay).",
+        "Secured 2nd Place at Aagaz, a national-level theatre competition."
+      ]
+    }
+  ],
+
+  "coursework": [
+    "Data Structures and Algorithms",
+    "Object-Oriented Programming",
+    "Operating Systems",
+    "Database Management Systems"
+  ],
+
+  "personalization_buckets": {
+    "backend_and_scalability": [
+      "BitAcademia multi-batch architecture",
+      "Database schema redesign",
+      "Backend performance optimization",
+      "Connecting Campuses REST APIs",
+      "MongoDB",
+      "Scalability",
+      "Performance Optimization"
+    ],
+
+    "full_stack_development": [
+      "Connecting Campuses",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST APIs",
+      "Route-level code splitting",
+      "Modular backend design"
+    ],
+
+    "ai_and_ml": [
+      "Medisage",
+      "LangChain.js",
+      "RAG",
+      "Pinecone",
+      "Vector-based semantic retrieval",
+      "AI-powered medical assistant",
+      "19,000+ structured medical knowledge records"
+    ],
+
+    "competitive_programming": [
+      "1200+ DSA problems",
+      "LeetCode Knight",
+      "Top 5% globally",
+      "LeetCode rating 1938",
+      "CodeChef 3 Star",
+      "Codeforces Pupil"
+    ],
+
+    "problem_solving": [
+      "1200+ DSA problems",
+      "LeetCode Knight",
+      "CodeChef 3 Star",
+      "Codeforces Pupil",
+      "IETE DevQuest 2024 2nd Place",
+      "Pantheon Hackathon 3rd Place"
+    ],
+
+    "leadership": [
+      "Technical Head at BitAcademia",
+      "Led scalable multi-batch architecture transition",
+      "Coordinated role-based admin implementation",
+      "GDG On Campus peer-learning workshops",
+      "Smart India Hackathon qualifier twice as team member and team leader"
+    ],
+
+    "achievement_driven": [
+      "LeetCode Knight",
+      "Top 5% globally",
+      "1200+ DSA problems",
+      "IETE DevQuest 2024 2nd Place",
+      "Pantheon Hackathon 3rd Place",
+      "Smart India Hackathon qualifier twice"
+    ],
+
+    "communication_and_extracurricular": [
+      "GDG On Campus peer-learning workshops",
+      "CSE Senior Batch Farewell Ceremony anchor",
+      "Ehsaas Dramatic Society",
+      "Mood Indigo 2024 representation",
+      "Aagaz 2nd Place"
+    ]
+  }
+}
